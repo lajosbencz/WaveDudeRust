@@ -25,9 +25,9 @@ eframe = { version = "=0.37.0", default-features = false, features = ["accesskit
 # The About page's icon.
 egui_extras = { version = "=0.37.0", default-features = false, features = ["image"] }
 # The UI runtime: routes, shortcuts, the command bus, toasts.
-egui_mineral = { version = "0.12.0", default-features = false, features = ["icu", "platform-pickers"] }
+egui_mineral = { version = "0.19.0", default-features = false, features = ["icu", "platform-pickers"] }
 # Material Design 3 components and theme on egui-mineral.
-egui_mineral_material = { version = "0.12.0", default-features = false, features = ["extras", "icu"] }
+egui_mineral_material = { version = "0.19.0", default-features = false, features = ["extras", "icu"] }
 # The licence text, rendered.
 egui_commonmark = { version = "=0.26.0", default-features = false, features = ["pulldown_cmark"] }
 tracing.workspace = true

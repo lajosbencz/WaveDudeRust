@@ -18,7 +18,7 @@ eframe = { version = "=0.37.0", default-features = false, features = ["wayland",
 # The menus' icons.
 egui_material_icons = { version = "=0.9.0", default-features = false, features = ["outline"] }
 # The tasks' bus, the file pickers, the runtime whose theme and locale follow the settings, the number boxes' range model.
-egui_mineral = { version = "0.12.0", default-features = false, features = ["icu", "platform-pickers"] }
+egui_mineral = { version = "0.19.0", default-features = false, features = ["icu", "platform-pickers"] }
 tracing.workspace = true
 waveduderust_app = { path = "../waveduderust_app" }
 waveduderust = { path = "../waveduderust", default-features = false, features = ["unstable-engine", "unstable-reflect", "unstable-view", "gpu", "run", "view"] }

@@ -31,7 +31,7 @@ eframe = { version = "=0.37.0", default-features = false, features = ["accesskit
 # The license texts as Markdown.
 egui_commonmark = { version = "=0.26.0", default-features = false, features = ["pulldown_cmark"] }
 # The UI runtime the classic kit (src/kit) is a stylekit of.
-egui_mineral = { version = "0.12.0", default-features = false, features = ["icu", "platform-pickers"] }
+egui_mineral = { version = "0.19.0", default-features = false, features = ["icu", "platform-pickers"] }
 # The image loader of the bundled PNGs (the About icon); eframe enables `image`'s PNG decoder.
 egui_extras = { version = "=0.37.0", default-features = false, features = ["image"] }
 # The menus' icons.
