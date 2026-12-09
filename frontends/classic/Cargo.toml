@@ -27,13 +27,13 @@ workspace = true
 [dependencies]
 anyhow.workspace = true
 # The window, its widgets and the wgpu renderer, whose device the engines share natively and the preview colours on.
-eframe = { version = "=0.37.0", default-features = false, features = ["accesskit", "clipboard", "wayland", "wgpu", "x11"] }
+eframe = { version = "=0.38.0", default-features = false, features = ["accesskit", "clipboard", "wayland", "wgpu", "x11"] }
 # The license texts as Markdown.
-egui_commonmark = { version = "=0.26.0", default-features = false, features = ["pulldown_cmark"] }
+egui_commonmark = { version = "=0.27.0", default-features = false, features = ["pulldown_cmark"] }
 # The UI runtime the classic kit (src/kit) is a stylekit of.
-egui_mineral = { version = "0.12.0", default-features = false, features = ["icu", "platform-pickers"] }
+egui_mineral = { version = "0.23.0", default-features = false, features = ["icu", "platform-pickers"] }
 # The image loader of the bundled PNGs (the About icon); eframe enables `image`'s PNG decoder.
-egui_extras = { version = "=0.37.0", default-features = false, features = ["image"] }
+egui_extras = { version = "=0.38.0", default-features = false, features = ["image"] }
 # The menus' icons.
 egui_material_icons = { version = "=0.9.0", default-features = false, features = ["outline"] }
 # The dock of panes around the Preview; its arrangement saves as JSON in the settings.
@@ -69,7 +69,7 @@ winresource = "0.1"
 
 [dev-dependencies]
 # The window driven headless on wgpu, through AccessKit.
-egui_kittest = { version = "=0.37.0", features = ["eframe", "wgpu"] }
+egui_kittest = { version = "=0.38.0", features = ["eframe", "wgpu"] }
 # Writes the scene images of tests/dialogs.rs.
 image = { workspace = true, features = ["png"] }
 tempfile.workspace = true
