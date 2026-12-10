@@ -21,15 +21,15 @@ waveduderust_icon_subset = { path = "../../crates/waveduderust_icon_subset" }
 [dependencies]
 anyhow.workspace = true
 # The window and the wgpu renderer, whose device the engines share natively.
-eframe = { version = "=0.37.0", default-features = false, features = ["accesskit", "clipboard", "wayland", "wgpu", "x11"] }
+eframe = { version = "=0.38.0", default-features = false, features = ["accesskit", "clipboard", "wayland", "wgpu", "x11"] }
 # The About page's icon.
-egui_extras = { version = "=0.37.0", default-features = false, features = ["image"] }
+egui_extras = { version = "=0.38.0", default-features = false, features = ["image"] }
 # The UI runtime: routes, shortcuts, the command bus, toasts.
-egui_mineral = { version = "0.12.0", default-features = false, features = ["icu", "platform-pickers"] }
+egui_mineral = { version = "0.23.0", default-features = false, features = ["icu", "platform-pickers"] }
 # Material Design 3 components and theme on egui-mineral.
-egui_mineral_material = { version = "0.12.0", default-features = false, features = ["extras", "icu"] }
+egui_mineral_material = { version = "0.23.0", default-features = false, features = ["extras", "icu"] }
 # The licence text, rendered.
-egui_commonmark = { version = "=0.26.0", default-features = false, features = ["pulldown_cmark"] }
+egui_commonmark = { version = "=0.27.0", default-features = false, features = ["pulldown_cmark"] }
 tracing.workspace = true
 waveduderust_app = { path = "../../crates/waveduderust_app" }
 waveduderust = { path = "../../crates/waveduderust", default-features = false, features = ["unstable-engine", "unstable-export", "unstable-reflect", "unstable-run", "unstable-scene", "gpu", "run", "export"] }

@@ -35,7 +35,7 @@ web-time.workspace = true
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 cargo-packager-updater = "0.2"
 directories = "6"
-notify = "8"
+notify = "9"
 opener = { version = "0.9", features = ["reveal"] }
 # Cisco's OpenH264 download: the same client and TLS the updater brings, and its archive format.
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots"] }
