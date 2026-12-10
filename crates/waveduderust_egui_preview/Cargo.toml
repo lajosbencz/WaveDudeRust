@@ -13,7 +13,7 @@ workspace = true
 
 [dependencies]
 # egui and the wgpu renderer the pictures are coloured on.
-eframe = { version = "=0.37.0", default-features = false, features = ["wgpu"] }
+eframe = { version = "=0.38.0", default-features = false, features = ["wgpu"] }
 tracing.workspace = true
 kurbo = "0.13"
 waveduderust_app = { path = "../waveduderust_app" }
