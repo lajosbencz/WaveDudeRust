@@ -66,7 +66,7 @@ num-complex = { version = "0.4", default-features = false, features = ["std"] }
 web-time.workspace = true
 wgpu = { workspace = true, optional = true }
 # The shapes, text layout and fonts the preview and the exports draw with; egui's painting layer without egui.
-epaint = { version = "=0.37.0", default-features = false, optional = true }
+epaint = { version = "=0.38.0", default-features = false, optional = true }
 # The graphs' and handles' logarithms, powers and trig in Rust, so an export's pixels do not depend on the
 # platform's maths library.
 libm = { version = "0.2", optional = true }
